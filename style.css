@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    background-color: white;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin: 10px 0;
+}
+
+input, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#addButton {
+    background-color: lightseagreen;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#addButton:hover {
+    background-color: navy;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin: 5px 0;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    background: #e8e8e8;
+}
+
+.task-text {
+    flex: 1;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.task-date {
+    color: #1976d2;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+.edit-btn, .delete-btn, .save-btn, .cancel-btn {
+    padding: 3px 8px;
+    margin-left: 5px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+    color: white;
+    min-width: auto;
+    width: auto;
+}
+
+.edit-btn {
+    background: #2196F3;
+}
+
+.delete-btn, .cancel-btn {
+    background: #f44336;
+}
+
+.save-btn {
+    background: #4CAF50;
+}
+
+.edit-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    margin-right: 10px;
+}
+
+.edit-text-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.edit-date-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.edit-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+mark {
+    background-color: #ffff99;
+    color: #333;
+    padding: 0;
+    border-radius: 2px;
+}
